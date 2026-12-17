@@ -1,0 +1,35 @@
+{
+  "username": "SungsooKwon",
+  "name": "SUNGSOO",
+  "role": "Data Scientist & AI Engineer @ MongooseAI",
+  "location": "Seoul, South Korea",
+  "palette": "blue",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": null
+  },
+  "aboutOrder": "oldest-first",
+  "about": [
+    { "message": "대구가톨릭대학교 석사 졸업 (AI빅데이터공학)", "date": "2025.02" },
+    { "message": "MongooseAI에 Data Scientist & AI Engineer로 합류", "date": "2025.05" },
+    { "message": "산업 제조 현장에 AI를 적용하는 업무 수행 중", "date": "현재" },
+    {
+      "message": "주요 관심 분야",
+      "date": "현재",
+      "tags": ["Optimal Control", "Time Series Prediction", "Anomaly Detection", "LLM", "Agent"]
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "Claude Code", "icon": "claude" },
+    { "name": "Codex", "icon": "codex" }
+  ],
+  "projects": [],
+  "links": [
+    { "type": "email", "label": "Email", "url": "mailto:thesng.k@gmail.com" },
+    { "type": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/sungsookwon/" },
+    { "type": "github", "label": "GitHub", "url": "https://github.com/SungsooKwon" }
+  ]
+}
